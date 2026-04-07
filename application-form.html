@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="apply.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>My School</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="improved.html">Home</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="apply.html">Back</a></li>
+                </ul>
+            </nav>
+            <div class="theme-toggle">
+                <label for="dark-mode-toggle">Dark Mode</label>
+                <input type="checkbox" id="dark-mode-toggle">
+            </div>
+            
+        </div>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <div class="container">
+                <h2>Application Form</h2>
+                <form action="submit-application.php" method="post" class="application-form">
+                    <fieldset>
+                        <legend>Personal Information</legend>
+                        <label for="first-name"><i class="fas fa-user"></i> First Name:</label>
+                        <input type="text" id="first-name" name="first-name" placeholder="John" required>
+                        
+                        <label for="last-name"><i class="fas fa-user"></i> Last Name:</label>
+                        <input type="text" id="last-name" name="last-name" placeholder="Doe" required>
+
+                        <label for="date-of-birth"><i class="fas fa-calendar-day"></i> Date of Birth:</label>
+                        <input type="date" id="date-of-birth" name="date-of-birth" required>
+                        
+                        <label for="email"><i class="fas fa-envelope"></i> Email Address:</label>
+                        <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+                        
+                        <label for="phone"><i class="fas fa-phone"></i> Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567" required>
+                    </fieldset>
+                    
+                    <fieldset>
+                        <legend>Educational Background</legend>
+                        <label for="highschool"><i class="fas fa-school"></i> High School Name:</label>
+                        <input type="text" id="highschool" name="highschool" placeholder="Central High School" required>
+                        
+                        <label for="graduation-year"><i class="fas fa-calendar-alt"></i> Year of Graduation:</label>
+                        <input type="number" id="graduation-year" name="graduation-year" placeholder="2024" required>
+                        
+                        <label for="gpa"><i class="fas fa-graduation-cap"></i> GPA:</label>
+                        <input type="text" id="gpa" name="gpa" placeholder="3.8" required>
+                    </fieldset>
+                    
+                    <fieldset>
+                        <legend>Additional Information</legend>
+                        <label for="program"><i class="fas fa-list-alt"></i> Program of Interest:</label>
+                        <select id="program" name="program" required>
+                            <option value="">Select a Program</option>
+                            <option value="engineering">Engineering</option>
+                            <option value="business">Business</option>
+                            <option value="arts">Arts</option>
+                            <!-- Add more options as needed -->
+                        </select>
+                        
+                        <label for="essay"><i class="fas fa-pen"></i> Personal Statement:</label>
+                        <textarea id="essay" name="essay" rows="5" placeholder="Write your personal statement here..." required></textarea>
+                    </fieldset>
+                    
+                    <fieldset>
+                        <legend>Submit</legend>
+                        <button type="submit" class="cta-button">Submit Application</button>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 My School. All rights reserved.</p>
+            <div class="social-media">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const toggleSwitch = document.querySelector('#dark-mode-toggle');
+        const currentTheme = localStorage.getItem('theme') || 'light';
+    
+        if (currentTheme === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            toggleSwitch.checked = true;
+        }
+    
+        toggleSwitch.addEventListener('change', () => {
+            if (toggleSwitch.checked) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                document.documentElement.setAttribute('data-theme', 'light');
+                localStorage.setItem('theme', 'light');
+            }
+        });
+    });
+    </script>
+    
+</html>
+

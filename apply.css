@@ -1,0 +1,531 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Styles */
+.header {
+    background: linear-gradient(135deg, #0033cc, #0099ff);
+    color: #fff;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header .logo h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+.nav ul li {
+    margin: 0 15px;
+}
+
+.nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.nav ul li a:hover {
+    background: #002a80;
+    border-radius: 5px;
+    color: #ffdd57;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to bottom right, rgba(0, 51, 204, 0.7), rgba(0, 153, 255, 0.7)), url('hero-bg.jpg') no-repeat center center/cover;
+    color: #fff;
+    padding: 120px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    padding: 15px 30px;
+    background: #ffdd57;
+    color: #0033cc;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #ffc107;
+    color: #002a80;
+}
+
+/* Info Section */
+.info {
+    background: #f9f9f9;
+    padding: 80px 0;
+}
+
+.info h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #0033cc;
+}
+
+.info p {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.info-list {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.info-list li {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+.info .cta-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #ffdd57;
+    color: #0033cc;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s ease, color 0.3s ease;
+    text-align: center;
+}
+
+.info .cta-button:hover {
+    background: #ffc107;
+    color: #002a80;
+}
+
+/* Application Requirements Section */
+.requirements {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.requirements h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #0033cc;
+}
+
+.requirements p {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.requirements-list {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+.requirements-list li {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+/* Testimonials Section */
+.testimonials {
+    padding: 80px 0;
+    background: #f9f9f9;
+}
+
+.testimonials h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #0033cc;
+}
+
+.testimonial {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+.testimonial p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.testimonial cite {
+    display: block;
+    text-align: right;
+    font-size: 1rem;
+    color: #666;
+}
+
+/* FAQs Section */
+.faqs {
+    padding: 80px 0;
+}
+
+.faqs h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #0033cc;
+}
+
+.faq-item {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+.faq-item h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #0033cc;
+}
+
+.faq-item p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+/* Contact Section */
+.contact {
+    padding: 80px 0;
+    background: #f9f9f9;
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #0033cc;
+}
+
+.contact p {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+address {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+}
+
+address a {
+    color: #0033cc;
+    text-decoration: none;
+}
+
+address a:hover {
+    text-decoration: underline;
+}
+
+/* Footer Styles */
+.footer {
+    background: #0033cc;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+.social-media {
+    margin-top: 10px;
+}
+
+.social-media a {
+    color: #fff;
+    margin: 0 15px;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+.social-media a:hover {
+    color: #e0e0e0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav ul {
+        flex-direction: column;
+    }
+
+    .hero h2 {
+        font-size: 2.5rem;
+    }
+
+    .hero p, .info p {
+        font-size: 1rem;
+    }
+
+    .info-list li {
+        font-size: 1rem;
+    }
+
+    .cta-button {
+        font-size: 1rem;
+    }
+}
+/* General Transitions */
+a, .cta-button {
+    transition: all 0.3s ease;
+}
+
+/* Header */
+.header .logo h1 {
+    animation: fadeIn 1s ease-out;
+}
+
+.nav ul li a:hover {
+    animation: hoverEffect 0.3s ease-in-out;
+}
+
+/* Hero Section */
+.hero h2, .hero p {
+    animation: fadeInUp 1s ease-out;
+}
+
+/* .cta-button {
+    animation: bounce 1s infinite;
+} */
+
+/* Info Section */
+.info h2, .info p {
+    animation: fadeInUp 1s ease-out;
+}
+
+.info-list li {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Requirements Section */
+.requirements h2, .requirements p {
+    animation: fadeInUp 1s ease-out;
+}
+
+.requirements-list li {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Testimonials Section */
+.testimonials h2 {
+    animation: fadeInUp 1s ease-out;
+}
+
+.testimonial {
+    animation: fadeInUp 1s ease-out;
+}
+
+/* FAQs Section */
+.faqs h2 {
+    animation: fadeInUp 1s ease-out;
+}
+
+.faq-item {
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Contact Section */
+.contact h2, .contact p {
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Footer */
+.footer {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes hoverEffect {
+    from {
+        background: #002a80;
+        color: #ffdd57;
+    }
+    to {
+        background: #0033cc;
+        color: #ffdd57;
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-30px);
+    }
+    60% {
+        transform: translateY(-15px);
+    }
+}
+/* General Transitions */
+a, .cta-button {
+    transition: all 0.3s ease;
+}
+
+/* Header */
+.header {
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header:hover {
+    background: linear-gradient(45deg, #0033cc, #0044cc);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Navigation Links */
+.nav ul li a {
+    transition: color 0.3s ease, background 0.3s ease;
+}
+
+.nav ul li a:hover {
+    color: #ffdd57;
+    background: #003399;
+}
+
+/* Hero Section */
+.hero h2, .hero p {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* CTA Button */
+.cta-button {
+    transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #ffc107;
+    color: #003399;
+    transform: scale(1.05);
+}
+
+/* Info Section */
+.info h2, .info p {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.info-list li {
+    transition: opacity 0.3s ease;
+}
+
+/* Requirements Section */
+.requirements h2, .requirements p {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.requirements-list li {
+    transition: opacity 0.3s ease;
+}
+
+/* Testimonials Section */
+.testimonial {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* FAQs Section */
+.faq-item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.faq-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Contact Section */
+.contact address a {
+    transition: color 0.3s ease;
+}
+
+.contact address a:hover {
+    color: #ffdd57;
+}
+
+/* Footer */
+.footer {
+    transition: background 0.3s ease;
+}
+
+.footer:hover {
+    background: #0033cc;
+}
+

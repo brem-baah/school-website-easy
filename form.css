@@ -1,0 +1,125 @@
+/* Default (Light Mode) */
+:root {
+    --background-color: #f9f9f9;
+    --text-color: #333;
+    --input-background: #fff;
+    --input-border: #ddd;
+    --button-background: #0044cc;
+    --button-text: #fff;
+    --button-hover-background: #0033aa;
+    --button-disabled-background: #ccc;
+}
+
+/* Dark Mode */
+[data-theme="dark"] {
+    --background-color: #1d1646;
+    --text-color: #e0e0e0;
+    --input-background: #333;
+    --input-border: #555;
+    --button-background: #0066ff;
+    --button-text: #fff;
+    --button-hover-background: #0044cc;
+    --button-disabled-background: #666;
+}
+
+/* Form Section */
+.form-section {
+    background: var(--background-color);
+    padding: 40px 0;
+}
+
+.form-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--text-color);
+    margin-bottom: 30px;
+}
+
+.application-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--input-background);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.application-form fieldset {
+    border: none;
+    margin-bottom: 20px;
+}
+
+.application-form legend {
+    font-size: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+
+.application-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+    color: var(--text-color);
+}
+
+.application-form input,
+.application-form select,
+.application-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid var(--input-border);
+    border-radius: 5px;
+    font-size: 1rem;
+    background: var(--input-background);
+    color: var(--text-color);
+    box-sizing: border-box;
+}
+
+.application-form input:focus,
+.application-form select:focus,
+.application-form textarea:focus {
+    border-color: var(--button-background);
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 68, 204, 0.2);
+}
+
+.application-form .cta-button {
+    background: var(--button-background);
+    color: var(--button-text);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.application-form .cta-button:hover {
+    background: var(--button-hover-background);
+    transform: translateY(-2px);
+}
+
+.application-form .cta-button:disabled {
+    background: var(--button-disabled-background);
+    cursor: not-allowed;
+}
+
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: var(--button-background);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.theme-toggle label {
+    color: #fff;
+    font-size: 1rem;
+    margin-right: 10px;
+}
+
+.theme-toggle input {
+    cursor: pointer;
+}
